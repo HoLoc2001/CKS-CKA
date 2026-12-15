@@ -36,6 +36,8 @@ Tuần 10–15  CKS  (6 tuần, ~10–12 giờ/tuần) → thi CKS
 | [docs/tuan-0-chuan-bi.md](docs/tuan-0-chuan-bi.md) | Kiến thức nền cần có trước khi bắt đầu |
 | [cka/lo-trinh-cka.md](cka/lo-trinh-cka.md) | Lộ trình CKA 8 tuần, chi tiết từng tuần |
 | [cks/lo-trinh-cks.md](cks/lo-trinh-cks.md) | Lộ trình CKS 6 tuần, chi tiết từng tuần |
+| [cka/notes/](cka/notes/README.md) | **Tài liệu học CKA** theo từng domain: giải thích, lệnh, YAML, bài tập |
+| [cks/notes/](cks/notes/README.md) | **Tài liệu học CKS** theo từng domain: giải thích, lệnh, YAML, bài tập |
 | [labs/README.md](labs/README.md) | Dựng môi trường lab và danh sách bài tập thực hành |
 | [docs/tai-nguyen.md](docs/tai-nguyen.md) | Khóa học, sách, trang luyện đề, repo tham khảo |
 | [docs/meo-thi.md](docs/meo-thi.md) | Mẹo làm bài, cấu hình terminal, checklist ngày thi |

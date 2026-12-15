@@ -2,11 +2,15 @@
 
 Giả định học khoảng **10–12 giờ/tuần** (1,5 giờ mỗi tối + buổi dài cuối tuần). Mỗi tuần gồm: học lý thuyết, làm lab, và tự kiểm tra. Quy tắc vàng: **70% thời gian là gõ lệnh**, không chỉ đọc.
 
+Tài liệu học chi tiết theo domain: [notes/](notes/README.md).
+
 Tỉ trọng domain (curriculum v1.37): Troubleshooting 30% · Cluster Architecture 25% · Services & Networking 20% · Workloads & Scheduling 15% · Storage 10%.
 
 ---
 
 ## Tuần 1 – Kiến trúc cluster và kubeadm
+
+📘 **Tài liệu học:** [01-kien-truc-cluster.md](notes/01-kien-truc-cluster.md)
 
 **Domain:** Cluster Architecture, Installation & Configuration
 
@@ -26,6 +30,8 @@ Tài liệu: [Creating a cluster with kubeadm](https://kubernetes.io/docs/setup/
 
 ## Tuần 2 – Vòng đời cluster, HA, etcd
 
+📘 **Tài liệu học:** [01-kien-truc-cluster.md](notes/01-kien-truc-cluster.md)
+
 **Domain:** Cluster Architecture, Installation & Configuration
 
 Học:
@@ -42,6 +48,8 @@ Lab:
 Tài liệu: [Upgrading kubeadm clusters](https://kubernetes.io/docs/tasks/administer-cluster/kubeadm/kubeadm-upgrade/), [Operating etcd](https://kubernetes.io/docs/tasks/administer-cluster/configure-upgrade-etcd/)
 
 ## Tuần 3 – RBAC, Helm, Kustomize, CRD/Operator
+
+📘 **Tài liệu học:** [02-rbac-helm-kustomize-crd.md](notes/02-rbac-helm-kustomize-crd.md)
 
 **Domain:** Cluster Architecture, Installation & Configuration
 
@@ -61,6 +69,8 @@ Lab:
 
 ## Tuần 4 – Workloads & Scheduling
 
+📘 **Tài liệu học:** [03-workloads-scheduling.md](notes/03-workloads-scheduling.md)
+
 **Domain:** Workloads & Scheduling (15%)
 
 Học:
@@ -78,6 +88,8 @@ Lab:
 - [ ] Sidecar container / init container.
 
 ## Tuần 5 – Services & Networking
+
+📘 **Tài liệu học:** [04-services-networking.md](notes/04-services-networking.md)
 
 **Domain:** Services & Networking (20%)
 
@@ -97,6 +109,8 @@ Lab:
 
 ## Tuần 6 – Storage
 
+📘 **Tài liệu học:** [05-storage.md](notes/05-storage.md)
+
 **Domain:** Storage (10%)
 
 Học:
@@ -113,6 +127,8 @@ Lab:
 Tuần này nhẹ, dùng thời gian còn lại để **ôn tuần 1–5**.
 
 ## Tuần 7 – Troubleshooting
+
+📘 **Tài liệu học:** [06-troubleshooting.md](notes/06-troubleshooting.md)
 
 **Domain:** Troubleshooting (30%) – domain nặng điểm nhất
 

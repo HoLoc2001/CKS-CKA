@@ -4,11 +4,15 @@
 
 Giả định học **10–12 giờ/tuần**. CKS có nhiều công cụ bên ngoài Kubernetes (kube-bench, Trivy, Falco, AppArmor…), nên cần dựng đủ các công cụ đó trong lab.
 
+Tài liệu học chi tiết theo domain: [notes/](notes/README.md).
+
 Tỉ trọng domain: Cluster Setup 15% · Cluster Hardening 15% · System Hardening 10% · Minimize Microservice Vulnerabilities 20% · Supply Chain Security 20% · Monitoring, Logging & Runtime Security 20%.
 
 ---
 
 ## Tuần 1 – Cluster Setup (15%)
+
+📘 **Tài liệu học:** [01-cluster-setup.md](notes/01-cluster-setup.md)
 
 Học:
 - NetworkPolicy ở mức bảo mật: default deny ingress + egress, chặn truy cập metadata cloud (`169.254.169.254`).
@@ -25,6 +29,8 @@ Lab:
 
 ## Tuần 2 – Cluster Hardening (15%)
 
+📘 **Tài liệu học:** [02-cluster-hardening.md](notes/02-cluster-hardening.md)
+
 Học:
 - RBAC theo nguyên tắc tối thiểu quyền, tìm quyền thừa (`kubectl auth can-i --list --as`).
 - ServiceAccount: `automountServiceAccountToken: false`, không dùng SA `default`, token ngắn hạn.
@@ -38,6 +44,8 @@ Lab:
 - [ ] Upgrade cluster thêm một minor version.
 
 ## Tuần 3 – System Hardening (10%)
+
+📘 **Tài liệu học:** [03-system-hardening.md](notes/03-system-hardening.md)
 
 Học:
 - Giảm bề mặt tấn công của host: gỡ package/service không dùng, đóng port (`ss -tlnp`, `systemctl disable`).
@@ -53,6 +61,8 @@ Lab:
 
 ## Tuần 4 – Minimize Microservice Vulnerabilities (20%)
 
+📘 **Tài liệu học:** [04-microservice-vulnerabilities.md](notes/04-microservice-vulnerabilities.md)
+
 Học:
 - **Pod Security Standards** (privileged / baseline / restricted) với **Pod Security Admission** qua label namespace (`enforce`, `audit`, `warn`).
 - SecurityContext: `runAsNonRoot`, `runAsUser`, `allowPrivilegeEscalation: false`, `capabilities.drop: ["ALL"]`, `readOnlyRootFilesystem`.
@@ -67,6 +77,8 @@ Lab:
 - [ ] Bật mTLS STRICT trong Istio (hoặc encryption trong Cilium).
 
 ## Tuần 5 – Supply Chain Security (20%) và Runtime Security (20%)
+
+📘 **Tài liệu học:** [05-supply-chain-security.md](notes/05-supply-chain-security.md), [06-monitoring-logging-runtime.md](notes/06-monitoring-logging-runtime.md)
 
 Tuần nặng nhất, có thể kéo dài thành 2 tuần nếu cần.
 
